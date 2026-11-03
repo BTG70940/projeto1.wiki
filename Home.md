@@ -1,6 +1,7 @@
 # A sintaxe básica do Markdown
 
 [Ir para a página extra](extra)
+[Ir para a página Wiki](wiki)
 
 [Listas](#listas) | [Imagens](#imagens) | [Código](#bloco-de-código) |
 
