@@ -35,3 +35,44 @@ Existem listas ordenadas e listas não-ordenadas
 - ESGHT
 - ESEC
 
+## Marcação "em linha"
+
+_texto em itálico_ entre _ OU entre *asterisco* (*)
+
+__Texto em negrito__ entre 2 __ ou dois **asteriscos** (**)
+
+texto ``monoespaçado`` (`código`) entre UM ou DOIS acentos graves
+
+texto ~~rasurado~~ entre 2 tils ~~
+
+## Ligações
+
+Para criar um link é preciso indicar o texto que vai aparecer e o LINK de ligação, desta forma:
+`[texto](link)`
+
+* [UALG](http://ww.ualg.pt)
+* [Google search][google]
+
+[google]:https://google.com
+
+## Imagens
+
+Imagens uma imagem é através de um ponto de exclamação ! antes do link
+
+![markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+## Bloco de códego 
+
+```python
+def soma(lista):
+    s = sum(lista)
+    return s
+```
+
+## Citações
+
+> The Markdown Guide is a free and
+> open-source reference guide that explains
+> how to use Markdown, the simple and
+> easy-to-use markup language you can
+> use to format virtually any document.
