@@ -1,1 +1,37 @@
-# Welcome to the projeto1 wiki!
+# A sintaxe básica do Markdown
+
+## Parágrafos
+
+Acima está um cabeçalho de nivel 2.
+fiz ENTAR na linha acima...
+
+para cirar um paragrafo é uma linha em branco
+
+## Listas
+
+Existem listas ordenadas e listas não-ordenadas
+
+### Listas Ordenadas
+
+1. batatas
+2. cebolas
+    1. ola
+    2. teste
+3. ola
+4. sal
+
+### Listas não Ordenadas
+
+* Bases de Dados
+* Matemática
+* Estatítica
+
++ STI
+    + ADC
++ LESTI
++ LEEC
+
+- ISE
+- ESGHT
+- ESEC
+
